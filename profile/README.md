@@ -1,8 +1,8 @@
-# Apocalypse Flyleague · APOCFLY
+# Apocalypse Flyleague · Apocfly
 
 **简体中文** · [English](https://github.com/apocfly/.github/blob/main/profile/README.en.md)
 
-**APOCFLY 是一个由模拟飞行爱好者发起的技术研发组织。** 
+**Apocfly 是一个由模拟飞行爱好者发起的技术研发组织。** 
 
 我们专注于模拟飞行联飞技术，开发联飞服务端、语音通信系统，以及飞行员和管制员使用的配套工具。
 
@@ -43,4 +43,4 @@ LiteFsd 采用 AGPL-3.0，仅提供基础 FSD 功能。团队不提供技术支�
 
 **保持热爱，奔赴山海！** 🛫
 
-© 2025–至今 APOCFLY
+© 2025–至今 Apocfly
